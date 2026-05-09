@@ -80,22 +80,7 @@ Updater запускает командную строку и через [curl](
 
 ### Настройка
 
-В папке `updater` отредактируйте `config.json`:
-
-```json
-{
-  "branch": "release",
-  "repo-link": "https://github.com/username/myapp",
-  "repo-name": "MyApp",
-  "owner": "https://github.com/username",
-  "contributors": "https://github.com/contrib1, https://github.com/contrib2",
-  "autoload": true,
-  "hotbar": true,
-  "dev-log": "https://github.com/username/myapp/releases",
-  "start-file": "MyApp.exe",
-  "dev-link": "https://t.me/devblog"
-}
-```
+В папке `updater` отредактируйте `config.json`.
 
 | Поле | Обязательное | Описание |
 |---|:---:|---|
